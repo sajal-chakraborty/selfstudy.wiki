@@ -1,1 +1,1 @@
-sds
+[text](https://github.com/sajal-chakraborty/selfstudy/wiki/Java_Design_Pattern)
